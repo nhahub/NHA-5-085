@@ -7,7 +7,7 @@ from sqlalchemy import create_engine, text
 # 1. إعدادات الاتصال بـ MySQL (عدّل الباسورد بس لو ليه باسورد)
 # ============================================================================
 DB_USER = "root"
-DB_PASSWORD = "YOUR_PASSWORD_HERE"  # <-- اكتب باسورد MySQL هنا (أو سيبه "" لو مفيش)
+DB_PASSWORD = "9112003"  # <-- اكتب باسورد MySQL هنا (أو سيبه "" لو مفيش)
 DB_HOST = "localhost"
 DB_PORT = 3306
 DB_NAME = "telecom_churn_db"
